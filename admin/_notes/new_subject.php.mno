@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rSubject" value="name:IdSubject;datatype:int,name:IdCategory;datatype:int,name:SubjectName;datatype:string,name:SubjectDescription;datatype:blob,name:CreatedDate;datatype:timestamp" />
+	<infoitem key="UD_rCategory" value="name:IdCategory;datatype:int,name:CategoryName;datatype:string,name:CategoryDescription;datatype:blob,name:Publish;datatype:int,name:Alias;datatype:string,name:CreatedUserID;datatype:int,name:DateCreated;datatype:timestamp,name:DateModified;datatype:timestamp" />
+</info>

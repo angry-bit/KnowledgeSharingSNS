@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rAnswer" value="name:IdAnswer;datatype:int,name:IdQuestion;datatype:int,name:userId;datatype:int,name:Answer;datatype:blob,name:Source;datatype:blob,name:Dated;datatype:timestamp,name:AskerLevelInSubject;datatype:int,name:AnswererLevelInSubject;datatype:int,name:MaxLevelofExperties;datatype:int,name:QuestionDifficulyValue;datatype:real,name:MaxDifficultyValueOfSubject;datatype:real,name:IsSelectedBestAnswer;datatype:int,name:ImpactWeight;datatype:real" />
+</info>

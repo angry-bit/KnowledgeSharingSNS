@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rSubjectReg" value="name:IdUserSubject;datatype:int,name:userId;datatype:int,name:IdSubject;datatype:int,name:RegistrationDate;datatype:timestamp" />
+</info>

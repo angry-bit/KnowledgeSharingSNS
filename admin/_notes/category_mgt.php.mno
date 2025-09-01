@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rShowCat" value="name:IdCategory;datatype:int,name:CategoryName;datatype:string,name:CategoryDescription;datatype:blob,name:Publish;datatype:int,name:Alias;datatype:string,name:CreatedUserID;datatype:int,name:DateCreated;datatype:timestamp,name:ModifiedUserId;datatype:int,name:DateModified;datatype:timestamp,name:MetaData;datatype:blob,name:Tags;datatype:blob" />
+</info>

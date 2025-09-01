@@ -1,0 +1,584 @@
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] TRUNCATE TABLE `tree` <No database selected>
+[2012-02-28 10:36:39] INSERT INTO `tree` (`id`, `parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 0, 1, 2, 0 ) <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] nf: no result set <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 1 <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] nf: no result set <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 1 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] nf: no result set <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 1 <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] nf: no result set <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 1 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] nf: no result set <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 2 <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] nf: no result set <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 2 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 2 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (2, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] nf: no result set <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 2 <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] nf: no result set <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 2 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 2 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (2, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] nf: no result set <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 4 <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] nf: no result set <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 4 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 4 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (4, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] nf: no result set <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 5 <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] nf: no result set <No database selected>
+[2012-02-28 10:36:39] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 5 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:36:39] No query pending <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 5 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:36:39] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (5, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:36:40] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:36:40] No query pending <No database selected>
+[2012-02-28 10:37:33] SELECT `left` FROM `tree` s WHERE `parent_id` = 0  <No database selected>
+[2012-02-28 10:37:33] No query pending <No database selected>
+[2012-02-28 10:37:33] nf: no result set <No database selected>
+[2012-02-28 10:37:33] SELECT COUNT(*) FROM `tree` s WHERE `parent_id` != 0 AND (SELECT COUNT(*) FROM `tree` WHERE `id` = s.`parent_id`) = 0  <No database selected>
+[2012-02-28 10:37:33] No query pending <No database selected>
+[2012-02-28 10:37:33] SELECT MAX(`right`) FROM `tree` <No database selected>
+[2012-02-28 10:37:33] No query pending <No database selected>
+[2012-02-28 10:37:33] SELECT COUNT(*) FROM `tree` <No database selected>
+[2012-02-28 10:37:33] No query pending <No database selected>
+[2012-02-28 10:37:33] SELECT COUNT(`id`) FROM `tree` s WHERE (SELECT COUNT(*) FROM `tree` WHERE `right` < s.`right` AND `left` > s.`left` AND `level` = s.`level` + 1) != (SELECT COUNT(*) FROM `tree` WHERE `parent_id` = s.`id`)  <No database selected>
+[2012-02-28 10:37:33] No query pending <No database selected>
+[2012-02-28 10:37:34] CREATE TEMPORARY TABLE `temp_tree` (`id` INTEGER NOT NULL, `parent_id` INTEGER NOT NULL, `position` INTEGER NOT NULL) type=HEAP <No database selected>
+[2012-02-28 10:37:34] INSERT INTO `temp_tree` SELECT `id`, `parent_id`, `position` FROM `tree` <No database selected>
+[2012-02-28 10:37:34] CREATE TEMPORARY TABLE `temp_stack` (`id` INTEGER NOT NULL, `left` INTEGER, `right` INTEGER, `level` INTEGER, `stack_top` INTEGER NOT NULL, `parent_id` INTEGER, `position` INTEGER ) type=HEAP <No database selected>
+[2012-02-28 10:37:34] SELECT COUNT(*) FROM temp_tree <No database selected>
+[2012-02-28 10:37:34] No query pending <No database selected>
+[2012-02-28 10:37:34] INSERT INTO `temp_stack` SELECT `id`, 1, NULL, 0, 1, `parent_id`, `position` FROM `temp_tree` WHERE `parent_id` = 0 <No database selected>
+[2012-02-28 10:37:34] DELETE FROM `temp_tree` WHERE `parent_id` = 0 <No database selected>
+[2012-02-28 10:37:34] CREATE TEMPORARY TABLE `temp_tree2` SELECT `id`, `title`, `type` FROM `tree`  <No database selected>
+[2012-02-28 10:37:34] TRUNCATE TABLE `tree` <No database selected>
+[2012-02-28 10:37:34] INSERT INTO tree (`id`, `parent_id`, `position`, `left`, `right`, `level` ) SELECT `id`, `parent_id`, `position`, `left`, `right`, `level` FROM temp_stack ORDER BY `id` <No database selected>
+[2012-02-28 10:37:34] UPDATE `tree` v, `temp_tree2` SET v.`id` = v.`id` , v.`title` = `temp_tree2`.`title` , v.`type` = `temp_tree2`.`type`  WHERE v.`id` = `temp_tree2`.`id`  <No database selected>
+[2012-02-28 10:37:34] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:37:34] No query pending <No database selected>
+[2012-02-28 10:37:34] TRUNCATE TABLE `tree` <No database selected>
+[2012-02-28 10:37:34] INSERT INTO `tree` (`id`, `parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 0, 1, 2, 0 ) <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] nf: no result set <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 1 <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] nf: no result set <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 1 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] nf: no result set <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 1 <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] nf: no result set <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 1 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] nf: no result set <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 2 <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] nf: no result set <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 2 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 2 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (2, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] nf: no result set <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 2 <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] nf: no result set <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 2 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 2 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (2, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] nf: no result set <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 4 <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] nf: no result set <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 4 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 4 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (4, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] nf: no result set <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 5 <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] nf: no result set <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 5 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 5 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:37:35] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (5, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:37:35] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:37:35] No query pending <No database selected>
+[2012-02-28 10:37:36] SELECT `left` FROM `tree` s WHERE `parent_id` = 0  <No database selected>
+[2012-02-28 10:37:36] No query pending <No database selected>
+[2012-02-28 10:37:36] nf: no result set <No database selected>
+[2012-02-28 10:37:36] SELECT COUNT(*) FROM `tree` s WHERE `parent_id` != 0 AND (SELECT COUNT(*) FROM `tree` WHERE `id` = s.`parent_id`) = 0  <No database selected>
+[2012-02-28 10:37:36] No query pending <No database selected>
+[2012-02-28 10:37:36] SELECT MAX(`right`) FROM `tree` <No database selected>
+[2012-02-28 10:37:36] No query pending <No database selected>
+[2012-02-28 10:37:36] SELECT COUNT(*) FROM `tree` <No database selected>
+[2012-02-28 10:37:36] No query pending <No database selected>
+[2012-02-28 10:37:36] SELECT COUNT(`id`) FROM `tree` s WHERE (SELECT COUNT(*) FROM `tree` WHERE `right` < s.`right` AND `left` > s.`left` AND `level` = s.`level` + 1) != (SELECT COUNT(*) FROM `tree` WHERE `parent_id` = s.`id`)  <No database selected>
+[2012-02-28 10:37:36] No query pending <No database selected>
+[2012-02-28 10:38:22] CREATE TEMPORARY TABLE `temp_tree` (`id` INTEGER NOT NULL, `parent_id` INTEGER NOT NULL, `position` INTEGER NOT NULL) type=HEAP <No database selected>
+[2012-02-28 10:38:22] INSERT INTO `temp_tree` SELECT `id`, `parent_id`, `position` FROM `tree` <No database selected>
+[2012-02-28 10:38:22] CREATE TEMPORARY TABLE `temp_stack` (`id` INTEGER NOT NULL, `left` INTEGER, `right` INTEGER, `level` INTEGER, `stack_top` INTEGER NOT NULL, `parent_id` INTEGER, `position` INTEGER ) type=HEAP <No database selected>
+[2012-02-28 10:38:22] SELECT COUNT(*) FROM temp_tree <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] INSERT INTO `temp_stack` SELECT `id`, 1, NULL, 0, 1, `parent_id`, `position` FROM `temp_tree` WHERE `parent_id` = 0 <No database selected>
+[2012-02-28 10:38:22] DELETE FROM `temp_tree` WHERE `parent_id` = 0 <No database selected>
+[2012-02-28 10:38:22] CREATE TEMPORARY TABLE `temp_tree2` SELECT `id`, `title`, `type` FROM `tree`  <No database selected>
+[2012-02-28 10:38:22] TRUNCATE TABLE `tree` <No database selected>
+[2012-02-28 10:38:22] INSERT INTO tree (`id`, `parent_id`, `position`, `left`, `right`, `level` ) SELECT `id`, `parent_id`, `position`, `left`, `right`, `level` FROM temp_stack ORDER BY `id` <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` v, `temp_tree2` SET v.`id` = v.`id` , v.`title` = `temp_tree2`.`title` , v.`type` = `temp_tree2`.`type`  WHERE v.`id` = `temp_tree2`.`id`  <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] TRUNCATE TABLE `tree` <No database selected>
+[2012-02-28 10:38:22] INSERT INTO `tree` (`id`, `parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 0, 1, 2, 0 ) <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] nf: no result set <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 1 <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] nf: no result set <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 1 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] nf: no result set <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 1 <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] nf: no result set <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 1 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] nf: no result set <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 2 <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] nf: no result set <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 2 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 2 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (2, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] nf: no result set <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 2 <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] nf: no result set <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 2 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 2 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (2, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] nf: no result set <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 4 <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] nf: no result set <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 4 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 4 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (4, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] nf: no result set <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 5 <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] nf: no result set <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 5 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 5 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:38:22] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (5, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:38:22] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:38:22] No query pending <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] TRUNCATE TABLE `tree` <No database selected>
+[2012-02-28 10:39:48] INSERT INTO `tree` (`id`, `parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 0, 1, 2, 0 ) <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] nf: no result set <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 1 <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] nf: no result set <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 1 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] nf: no result set <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 1 <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] nf: no result set <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 1 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] nf: no result set <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 2 <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] nf: no result set <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 2 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 2 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (2, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] nf: no result set <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 2 <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] nf: no result set <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 2 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 2 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (2, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] nf: no result set <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 4 <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] nf: no result set <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 4 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 4 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (4, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] nf: no result set <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 5 <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] nf: no result set <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 5 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 5 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:39:48] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (5, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:39:48] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:39:48] No query pending <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] TRUNCATE TABLE `tree` <No database selected>
+[2012-02-28 10:40:02] INSERT INTO `tree` (`id`, `parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 0, 1, 2, 0 ) <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] nf: no result set <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 1 <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] nf: no result set <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 1 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] nf: no result set <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 1 <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] nf: no result set <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 1 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] nf: no result set <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 2 <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] nf: no result set <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 2 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 2 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (2, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] nf: no result set <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 2 <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] nf: no result set <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 2 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 2 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (2, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] nf: no result set <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 4 <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] nf: no result set <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 4 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 4 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (4, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] nf: no result set <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 5 <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] nf: no result set <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 5 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 5 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-02-28 10:40:02] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (5, 0, 1, 2, 1) <No database selected>
+[2012-02-28 10:40:02] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-02-28 10:40:02] No query pending <No database selected>
+[2012-11-30 12:45:10] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-11-30 12:45:10] No query pending <No database selected>
+[2012-11-30 12:45:10] TRUNCATE TABLE `tree` <No database selected>
+[2012-11-30 12:45:10] INSERT INTO `tree` (`id`, `parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 0, 1, 2, 0 ) <No database selected>
+[2012-11-30 12:45:10] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-11-30 12:45:10] No query pending <No database selected>
+[2012-11-30 12:45:10] nf: no result set <No database selected>
+[2012-11-30 12:45:10] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-11-30 12:45:10] No query pending <No database selected>
+[2012-11-30 12:45:10] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 1 <No database selected>
+[2012-11-30 12:45:10] No query pending <No database selected>
+[2012-11-30 12:45:10] nf: no result set <No database selected>
+[2012-11-30 12:45:10] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-11-30 12:45:10] No query pending <No database selected>
+[2012-11-30 12:45:10] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 1 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:10] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:10] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:10] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 1, 2, 1) <No database selected>
+[2012-11-30 12:45:10] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-11-30 12:45:10] No query pending <No database selected>
+[2012-11-30 12:45:10] nf: no result set <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 1 <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] nf: no result set <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 1 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (1, 0, 1, 2, 1) <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] nf: no result set <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 2 <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] nf: no result set <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 2 ORDER BY `position` ASC <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 2 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (2, 0, 1, 2, 1) <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] nf: no result set <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 2 <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] nf: no result set <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 2 ORDER BY `position` ASC <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 2 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (2, 0, 1, 2, 1) <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] nf: no result set <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 4 <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] nf: no result set <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 4 ORDER BY `position` ASC <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 4 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (4, 0, 1, 2, 1) <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 0 <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] nf: no result set <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 0 ORDER BY `position` ASC <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `id` = 5 <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] nf: no result set <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 5 ORDER BY `position` ASC <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `position` = `position` + 1 WHERE `parent_id` = 5 AND `position` >= 0  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `left` = `left` + 2 WHERE `left` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] UPDATE `tree` SET `right` = `right` + 2 WHERE `right` >= 1  AND `id` NOT IN (-1)  <No database selected>
+[2012-11-30 12:45:11] INSERT INTO `tree` (`parent_id`, `position`, `left`, `right`, `level` ) VALUES (5, 0, 1, 2, 1) <No database selected>
+[2012-11-30 12:45:11] SELECT `id` , `parent_id` , `position` , `left` , `right` , `level` , `title` , `type` FROM `tree` WHERE `parent_id` = 1 ORDER BY `position` ASC <No database selected>
+[2012-11-30 12:45:11] No query pending <No database selected>

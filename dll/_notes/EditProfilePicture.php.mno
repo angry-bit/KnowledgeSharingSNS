@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rPic" value="name:id;datatype:int,name:img_name;datatype:string,name:img_type;datatype:string,name:img_size;datatype:int,name:img_data;datatype:blob" />
+	<infoitem key="UD_rPictureEdit" value="name:IdPicture;datatype:int,name:userId;datatype:int,name:PictureName;datatype:string,name:PictureSize;datatype:string,name:UploadedDate;datatype:timestamp,name:IsDefault;datatype:int" />
+</info>

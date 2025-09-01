@@ -1,0 +1,6 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_MyMatesInSubject" value="name:IdSubjectMate;datatype:int,name:userId;datatype:int,name:userIdMate;datatype:int,name:IdSubject;datatype:int,name:DataCreated;datatype:timestamp,name:IsConfirm;datatype:int,name:FriendsArray;datatype:blob" />
+	<infoitem key="UD_rMyMateRequests" value="name:IdSubjectMate;datatype:int,name:userId;datatype:int,name:userIdMate;datatype:int,name:IdSubject;datatype:int,name:DataCreated;datatype:timestamp,name:IsConfirm;datatype:int,name:FriendsArray;datatype:blob" />
+	<infoitem key="UD_rMyMateRequestsDetails" value="name:userId;datatype:int,name:name;datatype:string,name:firstName;datatype:string,name:middleName;datatype:string,name:lastName;datatype:string,name:password;datatype:string,name:email;datatype:string,name:passwordQuestion;datatype:string,name:PasswordAnswer;datatype:string,name:isAnonymous;datatype:unknown,name:createDate;datatype:timestamp,name:userLevel;datatype:int,name:block;datatype:unknown,name:dateOfBirth;datatype:timestamp,name:sex;datatype:unknown,name:friends_array;datatype:blob" />
+</info>

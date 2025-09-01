@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rProfile" value="name:userId;datatype:int,name:name;datatype:string,name:firstName;datatype:string,name:middleName;datatype:string,name:lastName;datatype:string,name:createDate;datatype:timestamp" />
+</info>

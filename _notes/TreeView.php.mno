@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rTree" value="name:IdCategory;datatype:int,name:ParentId;datatype:int,name:CategoryName;datatype:string,name:Level;datatype:int" />
+	<infoitem key="UD_rTreeChild" value="name:IdCategory;datatype:int,name:ParentId;datatype:int,name:CategoryName;datatype:string" />
+</info>

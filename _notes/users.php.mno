@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_usersList" value="name:userId;datatype:int,name:name;datatype:string,name:firstName;datatype:string,name:middleName;datatype:string" />
+</info>

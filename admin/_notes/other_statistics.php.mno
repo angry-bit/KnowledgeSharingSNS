@@ -1,0 +1,8 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rQBState" value="name:IdQuestion;datatype:int,name:IdSubject;datatype:int,name:IdChapter;datatype:int,name:IdTopic;datatype:int,name:QuestionTitle;datatype:string,name:QuestionDetails;datatype:blob,name:IsQuestionResolved;datatype:int,name:Viewed;datatype:int,name:QuestionBoosts;datatype:int,name:IPAddress;datatype:string,name:userId;datatype:int,name:QuestionDate;datatype:datetime" />
+	<infoitem key="UD_rTotalBoosts" value="name:IdQb;datatype:int,name:IdQuestion;datatype:int,name:userId;datatype:int,name:Dated;datatype:timestamp" />
+	<infoitem key="UD_rTotalQuestionSupported" value="name:IdAnswerSupport;datatype:int,name:IdAnswer;datatype:int,name:userId;datatype:int,name:DateSupported;datatype:timestamp,name:AskerLevelInSubject;datatype:int,name:AnswererLevelInSubject;datatype:int,name:SupporterLevelInSubject;datatype:int,name:MaxLevelOfExperties;datatype:int,name:QuestionDifficultyValue;datatype:real,name:MaxDifficultyValueOfSubject;datatype:real,name:ImpactWeight;datatype:real" />
+	<infoitem key="UD_rTotAnsSupports" value="name:IdAnswerSupport;datatype:int,name:IdAnswer;datatype:int,name:userId;datatype:int,name:DateSupported;datatype:timestamp,name:AskerLevelInSubject;datatype:int,name:AnswererLevelInSubject;datatype:int,name:SupporterLevelInSubject;datatype:int,name:MaxLevelOfExperties;datatype:int,name:QuestionDifficultyValue;datatype:real,name:MaxDifficultyValueOfSubject;datatype:real,name:ImpactWeight;datatype:real" />
+	<infoitem key="UD_rAnswer" value="name:Answer;datatype:blob,name:Source;datatype:blob" />
+</info>

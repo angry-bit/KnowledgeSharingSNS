@@ -1,0 +1,41 @@
+html, body {height:100%; margin: 0; padding: 0; }
+
+html>body {
+
+} /* Reset Base Font Size */
+
+body {
+
+}
+
+h1, h2 { font-family: 'trebuchet ms', verdana, arial; padding: 10px; margin: 0 }
+h1 { font-size: large }
+
+#banner { padding: 15px; background-color: #06b; color: white; font-size: large; border-bottom: 1px solid #ccc;
+    background: url(bg.gif) repeat-x; text-align: center }
+#banner a { color: white; }
+
+#main {
+	padding: 0em;
+	font-family: Verdana, helvetica, arial, sans-serif;
+	font-size: 68.75%;
+	color: #333;
+}
+
+a img { border: none; }
+.treeheader {
+	background-color: #F2F2F2;
+	padding-top: 5px;
+	padding-right: 4px;
+	padding-bottom: 5px;
+	padding-left: 4px;
+	text-align: left;
+	border-top-width: 1px;
+	border-top-style: solid;
+	border-top-color: #CCC;
+	border-bottom-width: 4px;
+	border-bottom-style: solid;
+	border-bottom-color: #FFF;
+	text-transform: uppercase;
+	margin-top: 10px;
+}

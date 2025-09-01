@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rQuestionAsk" value="name:IdQuestion;datatype:int,name:IdSubject;datatype:int,name:IdChapter;datatype:int,name:IdTopic;datatype:int,name:QuestionTitle;datatype:string,name:QuestionDetails;datatype:blob,name:Viewed;datatype:int,name:QuestionBoosts;datatype:int,name:IPAddress;datatype:int" />
+</info>

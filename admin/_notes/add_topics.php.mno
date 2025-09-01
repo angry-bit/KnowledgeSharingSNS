@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rTopics" value="name:IdTopic;datatype:int,name:IdChapter;datatype:int,name:TopicName;datatype:string,name:TopicDescription;datatype:blob,name:DateCreated;datatype:timestamp,name:SerialNumber;datatype:int,name:TopicNumber;datatype:int,name:TopicValue;datatype:real" />
+	<infoitem key="UD_rChapter" value="name:IdChapter;datatype:int,name:IdSubject;datatype:int,name:ChapterName;datatype:string,name:ChapterDescription;datatype:blob,name:DateCreated;datatype:timestamp,name:DateModified;datatype:timestamp,name:Chapters;datatype:int,name:SerialNumber;datatype:int,name:ChapterValue;datatype:int" />
+</info>

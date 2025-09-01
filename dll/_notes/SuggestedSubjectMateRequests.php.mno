@@ -1,0 +1,5 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rAddSubjectMate" value="name:IdSubjectMate;datatype:int,name:userId;datatype:int,name:IdSubject;datatype:int,name:DataCreaated;datatype:timestamp,name:IsConfirm;datatype:int" />
+	<infoitem key="UD_rSubjectMateRequest" value="name:IdSubjectMate;datatype:int,name:userId;datatype:int,name:userIdMate;datatype:int,name:IdSubject;datatype:int,name:DataCreaated;datatype:timestamp,name:IsConfirm;datatype:int" />
+</info>

@@ -1,0 +1,7 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rIsMate" value="name:IdSubjectMate;datatype:int,name:userId;datatype:int,name:userIdMate;datatype:int,name:IdSubject;datatype:int,name:DataCreated;datatype:timestamp,name:IsConfirm;datatype:int,name:IsDeny;datatype:int" />
+	<infoitem key="UD_rIsMateReqPanding" value="name:IdSubjectMate;datatype:int,name:userId;datatype:int,name:userIdMate;datatype:int,name:IdSubject;datatype:int,name:DataCreated;datatype:timestamp,name:IsConfirm;datatype:int,name:IsDeny;datatype:int" />
+	<infoitem key="UD_rAcceptMateReq" value="name:IdSubjectMate;datatype:int,name:userId;datatype:int,name:userIdMate;datatype:int,name:IdSubject;datatype:int,name:DataCreated;datatype:timestamp,name:IsConfirm;datatype:int,name:IsDeny;datatype:int" />
+	<infoitem key="UD_rIsDeny" value="name:IdSubjectMate;datatype:int,name:userId;datatype:int,name:userIdMate;datatype:int,name:IdSubject;datatype:int,name:DataCreated;datatype:timestamp,name:IsConfirm;datatype:int,name:IsDeny;datatype:int" />
+</info>

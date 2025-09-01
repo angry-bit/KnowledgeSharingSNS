@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rIToo" value="name:IdQb;datatype:int,name:IdQuestion;datatype:int,name:userId;datatype:int,name:Dated;datatype:timestamp" />
+</info>

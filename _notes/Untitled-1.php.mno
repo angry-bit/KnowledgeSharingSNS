@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rQnTopics" value="name:IdQuestion;datatype:int,name:IdSubject;datatype:int,name:IdChapter;datatype:int,name:IdTopic;datatype:int,name:QuestionTitle;datatype:string,name:QuestionDetails;datatype:blob,name:IsQuestionResolved;datatype:int,name:Viewed;datatype:int,name:QuestionBoosts;datatype:int,name:IPAddress;datatype:string,name:userId;datatype:int,name:QuestionDate;datatype:timestamp" />
+</info>

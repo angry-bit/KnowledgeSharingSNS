@@ -1,0 +1,4 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<info>
+	<infoitem key="UD_rSelectAsBest" value="name:IdAnswer;datatype:int,name:IdQuestion;datatype:int,name:userId;datatype:int,name:ImpactWeight;datatype:real" />
+</info>
